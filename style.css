@@ -1,0 +1,128 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    background: linear-gradient(135deg, #101329, #202044, #321d42);
+    overflow-x: hidden;
+}
+
+header {
+    padding: 80px 20px 50px;
+    background: linear-gradient(135deg, #25234b, #49305d);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+h1 {
+    color: #ff8fc7;
+    font-size: 46px;
+    text-shadow: 0 0 20px #ff55a8;
+}
+
+header p {
+    color: #d8d7ff;
+    font-size: 19px;
+}
+
+main {
+    max-width: 650px;
+    margin: 55px auto;
+    padding: 40px 25px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.13);
+    border-radius: 22px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+}
+
+h2 {
+    color: #80dfff;
+    font-size: 29px;
+}
+
+main p {
+    color: #e4e2f5;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+button {
+    margin-top: 20px;
+    padding: 16px 30px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(90deg, #ec4899, #8b5cf6);
+    box-shadow: 0 0 20px rgba(236,72,153,0.4);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 0 30px rgba(236,72,153,0.7);
+}
+
+#message {
+    color: #ff9dcc;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+footer {
+    padding: 25px;
+    color: #b9b5d5;
+}
+
+/* Плаваючі сердечка */
+body::before,
+body::after {
+    position: fixed;
+    z-index: -1;
+    color: rgba(255,120,190,0.18);
+    font-size: 90px;
+    animation: float 6s ease-in-out infinite;
+    pointer-events: none;
+}
+
+body::before {
+    content: "♥";
+    top: 35%;
+    left: 8%;
+}
+
+body::after {
+    content: "♥";
+    top: 65%;
+    right: 8%;
+    animation-delay: 2s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(-10deg);
+    }
+    50% {
+        transform: translateY(-30px) rotate(10deg);
+    }
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 34px;
+    }
+
+    main {
+        margin: 30px 15px;
+        padding: 30px 18px;
+    }
+}
+
